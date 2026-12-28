@@ -10,6 +10,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#18332255,transparent 35%),var(--bg);color:var(--text);font:15px/1.7 "SFMono-Regular",Consolas,"Liberation Mono",monospace}
 a{color:var(--green);text-decoration:none}a:hover{color:var(--lime);text-decoration:underline}.wrap{max-width:1120px;margin:auto;padding:0 26px}
 header{position:sticky;top:0;z-index:5;background:#090d0beF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.text {font-size: clamp(30px, 5vw, 55px);font-weight: bold;margin-top: 2%;margin-bottom:20px;line-height: 1.3;}  p span {color: #83f28f;font-weight: bold;}
 .nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{color:var(--green);font-weight:700}.brand:before{content:"[ ";color:var(--muted)}.brand:after{content:" ]";color:var(--muted)}nav{display:flex;gap:22px;flex-wrap:wrap;font-size:12px}nav a{color:var(--muted)}nav a:hover{color:var(--green)}
 .hero{padding:94px 0 76px;min-height:570px;display:flex;flex-direction:column;justify-content:center}.eyebrow{color:var(--green);font-size:13px}.prompt{color:var(--muted);margin:0 0 18px}.prompt b{color:var(--green)}h1{font-size:clamp(38px,7vw,76px);line-height:1.08;letter-spacing:-3px;margin:0 0 22px;color:#effff1}h1 span{color:var(--green)}.intro{max-width:760px;font-size:17px;color:#b6c8ba}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid var(--green);padding:10px 16px;border-radius:4px;color:var(--green);background:#102017;cursor:pointer;font:inherit;font-size:13px}.btn.primary{background:var(--green);color:#08100a;font-weight:700}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px #83f28f22;text-decoration:none}
 .cursor{display:inline-block;width:9px;height:1.05em;background:var(--green);vertical-align:-2px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
@@ -27,24 +28,24 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:11px;display:flex;justif
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">vpn-engineer@portfolio</a><nav><a href="#about">about</a><a href="#skills">skills</a><a href="#projects">projects</a><a href="#experience">experience</a><a href="#contact">contact</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home">ramyapriya@portfolio</a><nav><a href="#about">about</a><a href="#skills">skills</a><a href="#projects">projects</a><a href="#experience">experience</a><a href="#contact">contact</a><a href="recruiter_view.html">Recruier View</a></nav></div></header>
 <main class="wrap">
 <section class="hero" id="home" style="border:0">
-<p class="prompt">visitor@portfolio:~$ <b>./welcome.sh</b></p>
-<div class="eyebrow">// NETWORK SECURITY • VPN • SASE</div>
-<h1>Securing access.<br><span>Solving complexity.</span></h1>
-<p class="intro">I'm a VPN Engineer focused on enterprise remote access, secure connectivity and practical automation. I work across Palo Alto Prisma Access and Ivanti Connect Secure, turning complex connectivity issues into stable, supportable solutions.</p>
-<div class="actions"><a class="btn primary" href="#projects">explore my work →</a><a class="btn" href="#contact">say hello</a><button class="btn" onclick="openConsole()">open terminal [~]</button></div>
+<p class="prompt"><b>Hello, friend.</b></p>
+<h1>Ramya Priya R<br></h1>
+<p class="intro">I'm a VPN Engineer focused on enterprise remote access, secure connectivity and practical automation. I work across Palo Alto Prisma Access and Ivanti Connect Secure, turning connectivity issues into stable, supportable solutions.</p>
+<p class="text">Securing Tunnels<br><span>Through and Beyond.</span></p>
+<div class="actions"><a class="btn primary" href="#projects">explore my work →</a><a class="btn" href="recruiter_view.html">Recruiter View</a><a class="btn" href="#contact">say hello</a><button class="btn" onclick="openConsole()">open terminal [~]</button></div>
 <div class="stats">
 <div class="stat"><strong>5+</strong><span>years in enterprise VPN</span></div>
 <div class="stat"><strong>L3</strong><span>troubleshooting & RCA</span></div>
 <div class="stat"><strong>2</strong><span>automation utilities built</span></div>
 </div>
 </section>
-<section id="about"><div class="section-head"><span class="num">01 //</span><h2>about</h2><small>who's behind the tunnels</small></div>
+<section id="about"><div class="section-head"><span class="num">//</span><h2>ABOUT</h2><small>who's behind the tunnels</small></div>
 <div class="card"><p>I'm an enterprise VPN and network security professional with around five years of experience supporting and improving secure remote-access environments. My work spans Palo Alto Prisma Access, GlobalProtect and Ivanti Connect Secure, including policy and access troubleshooting, authentication integrations, upgrades, migrations, packet analysis and production support.</p><p style="margin-top:12px">I enjoy digging into the evidence — logs, packet captures, routes and policy behaviour — to isolate the real cause of an issue. I also build Python utilities to reduce repetitive analysis and make configuration work more consistent.</p></div>
 </section>
-<section id="skills"><div class="section-head"><span class="num">02 //</span><h2>toolkit & skills</h2><small>the gear behind the work</small></div>
+<section id="skills"><div class="section-head"><span class="num">//</span><h2>TOOLS & SKILLS</h2><small>the gear behind the work</small></div>
 <div class="skills">
 <div class="skill"><b>Palo Alto Networks</b><span>Prisma Access, GlobalProtect, SCM, Prisma Browser, Service Connections, Remote Networks, Mobile User Gateways, Traffic Steering, Explicit Proxy</span></div>
 <div class="skill"><b>Ivanti</b><span>Connect Secure, SSL VPN, ESP, access policies, user roles, application profiles, upgrades and migrations</span></div>
@@ -53,31 +54,33 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:11px;display:flex;justif
 <div class="skill"><b>Infrastructure</b><span>Azure VMs, VMware, Hyper-V, on-premises to Azure migration support and change activities</span></div>
 <div class="skill"><b>Automation</b><span>Python scripting, XML processing, configuration comparison and compliance reporting</span></div>
 </div></section>
-<section id="projects"><div class="section-head"><span class="num">03 //</span><h2>selected projects</h2><small>less manual work, more signal</small></div>
+<section id="projects"><div class="section-head"><span class="num">//</span><h2>AUTOMATION</h2><small>less manual work, more signal</small></div>
 <div class="grid">
 <article class="card project"><h3>SSL VPN Configuration Analyzer</h3><p>Developed a Python utility to compare SSL VPN configurations across devices and generate compliance reports highlighting missing, inconsistent or non-standard settings.</p><div class="tags"><span class="tag">Python</span><span class="tag">Config analysis</span><span class="tag">Compliance</span></div><div class="stack">FOCUS: repeatable configuration validation</div></article>
 <article class="card project"><h3>Ivanti XML Processing Utility</h3><p>Built a Python utility to process Ivanti Connect Secure XML configuration files and structure the data for easier analysis and translation into Palo Alto Prisma Browser workflows.</p><div class="tags"><span class="tag">Python</span><span class="tag">XML</span><span class="tag">Migration support</span></div><div class="stack">FOCUS: structured data extraction</div></article>
 <article class="card project"><h3>VPN Upgrade & Migration Support</h3><p>Supported enterprise VPN upgrades, migration activities and configuration changes across on-premises and cloud-hosted environments, with attention to access continuity and validation.</p><div class="tags"><span class="tag">Ivanti ICS</span><span class="tag">Azure</span><span class="tag">Change management</span></div><div class="stack">FOCUS: secure and controlled transitions</div></article>
 <article class="card project"><h3>Advanced Incident Investigation</h3><p>Investigated complex access and connectivity issues using platform logs, packet captures, policy checks and end-to-end path validation to identify root causes and support resolution.</p><div class="tags"><span class="tag">L3 support</span><span class="tag">Packet capture</span><span class="tag">RCA</span></div><div class="stack">FOCUS: evidence-led troubleshooting</div></article>
 </div></section>
-<section id="experience"><div class="section-head"><span class="num">04 //</span><h2>experience snapshot</h2><small>what I work on</small></div>
+<section id="experience"><div class="section-head"><span class="num">//</span><h2>EXPERIENCE SNAPSHOT</h2><small>what I work on</small></div>
 <div class="timeline">
 <div class="event"><h3>Enterprise VPN Operations & L3 Support</h3><p>Support business-critical remote-access services across Ivanti Connect Secure and Palo Alto environments. Handle complex incidents, log reviews, packet captures, root-cause analysis and escalations.</p></div>
 <div class="event"><h3>Secure Access Configuration & Change</h3><p>Work with access policies, authentication, tunnelling, application profiles, service connections, remote networks and platform changes. Assist with upgrades, migrations and vulnerability-related remediation activities.</p></div>
 <div class="event"><h3>Automation & Continuous Improvement</h3><p>Create Python-based utilities that streamline configuration comparison, XML processing and repeatable analysis.</p></div>
 </div>
 </section>
-<section id="awards"><div class="section-head"><span class="num">05 //</span><h2>recognition</h2><small>good work gets noticed</small></div>
+<section id="awards"><div class="section-head"><span class="num">//</span><h2>RECOGNITION</h2><small>good work gets noticed</small></div>
 <div class="awards"><div class="award"><strong>★ Nikites Specialist – Skilled Techie</strong><span>Recognition for technical contribution and critical deliverables.</span></div><div class="award"><strong>★ Gladiator Award</strong><span>Recognition for ownership, delivery and customer-focused work.</span></div></div>
 </section>
-<section id="contact"><div class="section-head"><span class="num">06 //</span><h2>contact</h2><small>open a secure channel</small></div>
-<div class="card"><p>Interested in VPN engineering, network security, SASE or secure-access opportunities? Let's connect.</p><div class="actions"><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">email me ↗</a><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></div><p style="font-size:11px;color:var(--muted);margin-top:15px">Replace the email, LinkedIn and GitHub placeholders with your actual profile links before publishing.</p></div>
+<section id="contact"><div class="section-head"><span class="num">//</span><h2>CONTACT</h2></div>
+<div class="card"><div class="actions"><a class="btn primary" href="mailto:ramyamsr17@gmail.com">email me ↗</a><a class="btn" href="https://www.linkedin.com/in/ramyapr17/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+</div>
 </section>
-<div class="terminal"><div class="terminal-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><pre><span class="g">vpn-engineer@portfolio:~$</span> whoami
-Network Security Engineer | VPN | SASE | Automation
-<span class="g">vpn-engineer@portfolio:~$</span> status
+<div class="terminal"><div class="terminal-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><pre><span class="g">Ramya Priya R 
+~ whoami ~</span>
+Network Engineer | VPN | SASE | Automation
+<span class="g">~ status ~</span>
 All tunnels operational. Always learning.<span class="cursor"></span></pre></div>
-<footer><span>© <span id="year"></span> VPN Engineer · built on the grid</span><span>Secure by design. Curious by default.</span></footer>
+<footer><span>© <span id="year"></span> Ramya Priya R · built on the grid · views are my own</span><span>Secure by design. Curious by default.</span></footer>
 </main>
 <div id="console" role="dialog" aria-modal="true" aria-label="Portfolio terminal"><div class="console-box"><div class="console-head"><span>vpn-engineer@portfolio:~$ terminal</span><button class="btn" onclick="closeConsole()">close [x]</button></div><div class="console-output" id="consoleOutput">Type <b>help</b> and press Enter to explore.</div><input id="command" autocomplete="off" spellcheck="false" placeholder="enter command..." onkeydown="if(event.key==='Enter')runCommand()"></div></div>
 <script>
